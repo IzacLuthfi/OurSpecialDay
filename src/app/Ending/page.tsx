@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import { motion } from 'framer-motion';
 import { Heart, RefreshCw, Star, Sparkles } from 'lucide-react';
@@ -9,6 +10,31 @@ const caveat = Caveat({ subsets: ['latin'], weight: ['400', '700'] });
 
 export default function EndingPage() {
   const router = useRouter();
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    // Inisialisasi musik penutup
+    const audio = new Audio('/sounds/end.mp3');
+    audio.loop = true; // Biar musiknya terus mengalun selama dia di halaman ini
+    audioRef.current = audio;
+
+    // Putar otomatis
+    audio.play().catch((err) => console.log('Autoplay ditunda browser:', err));
+
+    // Cleanup saat keluar dari halaman
+    return () => {
+      audio.pause();
+      audio.src = '';
+    };
+  }, []);
+
+  const handleRestart = () => {
+    // Matikan musik sebelum kembali ke awal
+    if (audioRef.current) {
+      audioRef.current.pause();
+    }
+    router.push('/Opening');
+  };
 
   return (
     <main className="min-h-[100dvh] w-full flex flex-col items-center justify-center p-6 bg-[#0f172a] text-white overflow-hidden relative">
@@ -76,7 +102,7 @@ export default function EndingPage() {
               Terima kasih sudah mengikuti perjalanan kecil ini dari awal sampai akhir. Aku harap kejutan sederhana ini bisa buat kamu senyum hari ini.
             </p>
             <p>
-              Aku nggak sabar buat jemput kamu jam 13.00 nanti. Pakai baju terbaikmu, bawa senyum manismu, dan mari kita buat memori baru yang luar biasa.
+              I LOVE YOU, LIAN. Terima kasih sudah jadi bagian terindah dalam hidupku. Sampai jumpa di petualangan kita selanjutnya!
             </p>
             <p className={`text-2xl md:text-3xl text-pink-400 mt-8 ${caveat.className}`}>
               I Love You More Than Words Can Say, Lian.
@@ -98,7 +124,7 @@ export default function EndingPage() {
           </div>
 
           <button
-            onClick={() => router.push('/Opening')}
+            onClick={handleRestart}
             className="flex items-center gap-2 text-slate-400 hover:text-white transition-colors text-xs bg-white/5 px-4 py-2 rounded-full border border-white/10"
           >
             <RefreshCw size={14} /> Ulangi Perjalanan
