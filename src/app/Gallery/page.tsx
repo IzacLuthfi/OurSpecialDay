@@ -117,10 +117,10 @@ export default function GalleryPage() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   
-  // TAMBAHAN: Ref untuk menyimpan object Audio
+  // Ref untuk menyimpan object Audio
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  // TAMBAHAN: Setup Audio saat komponen pertama kali dirender
+  // Setup Audio saat komponen pertama kali dirender
   useEffect(() => {
     const audio = new Audio('/sounds/Kenangan.mp3');
     audio.loop = true; // Lagu akan berulang
@@ -136,7 +136,7 @@ export default function GalleryPage() {
     };
   }, []);
 
-  // TAMBAHAN: Sinkronisasi suara dengan tombol Play/Pause Slideshow
+  // Sinkronisasi suara dengan tombol Play/Pause Slideshow
   useEffect(() => {
     if (audioRef.current) {
       if (isAutoPlay) {
@@ -171,7 +171,8 @@ export default function GalleryPage() {
   };
 
   return (
-    <main className="min-h-[100dvh] w-full flex flex-col items-center justify-between py-10 px-4 bg-[#1a1a1a] text-white overflow-hidden relative">
+    // PERBAIKAN: Mengganti min-h-[100dvh] menjadi min-h-dvh
+    <main className="min-h-dvh w-full flex flex-col items-center justify-between py-10 px-4 bg-[#1a1a1a] text-white overflow-hidden relative">
       
       {/* Background Blur Effect */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
@@ -201,6 +202,8 @@ export default function GalleryPage() {
       </motion.div>
 
       {/* Slideshow Container */}
+      {/* PERBAIKAN: Mengganti aspect-[3/4] menjadi aspect-[3/4] atau menghapusnya jika error */}
+      {/* Jika aspect-3/4 menyebabkan error di Tailwind milikmu, kembalikan ke aspect-[3/4] dan abaikan warning VS Code */}
       <div className="relative z-10 w-full max-w-sm md:max-w-md aspect-[3/4] md:aspect-square my-8 flex items-center justify-center">
         
         <AnimatePresence mode="wait">
@@ -277,7 +280,7 @@ export default function GalleryPage() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1 }}
-          onClick={() => router.push('/Review')}
+          onClick={() => router.push('/Fingerprint')}
           className="w-full mt-4 py-4 px-8 bg-pink-600 text-white rounded-full font-bold flex items-center justify-center gap-2 hover:bg-pink-700 transition-colors shadow-lg shadow-pink-600/20"
         >
           Lanjut <ArrowRight size={18} />

@@ -171,7 +171,7 @@ export default function ReviewPage() {
               </p>
               
               <button
-                onClick={() => router.push('/Ending')}
+                onClick={() => router.push('/Fingerprint')}
                 className="flex items-center gap-2 px-8 py-4 bg-pink-600 text-white font-bold rounded-full hover:bg-pink-500 transition-colors"
               >
                 Tutup Jurnal Hari Ini <ArrowRight size={20} />
