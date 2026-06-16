@@ -108,7 +108,107 @@ const photos = [
   {
     id: 20,
     src: '/gallery/photo20.jpg',
-    caption: 'I love you in every universe. Selamat ulang tahun yang ke-21, Sayang!'
+    caption: 'Setiap langkah kerasa lebih ringan kalau tanganku menggenggam tanganmu.'
+  },
+  {
+    id: 21,
+    src: '/gallery/photo21.jpg',
+    caption: 'Senyum ini nih yang selalu bikin aku semangat ngerjain tugas kuliah sampai larut malam.'
+  },
+  {
+    id: 22,
+    src: '/gallery/photo22.jpg',
+    caption: 'Di setiap doa yang aku panjatkan, selalu ada nama kamu di dalamnya.'
+  },
+  {
+    id: 23,
+    src: '/gallery/photo23.jpg',
+    caption: 'Nggak peduli secapek apa hari ini, ngeliat kamu ketawa udah cukup buat jadi obatnya.'
+  },
+  {
+    id: 24,
+    src: '/gallery/photo24.jpg',
+    caption: 'Ngebayangin masa depan bareng kamu itu selalu jadi bagian favorit dari hari-hariku.'
+  },
+  {
+    id: 25,
+    src: '/gallery/photo25.jpg',
+    caption: 'Setiap detiknya berharga kalau dihabisin bareng cewek paling cantik ini.'
+  },
+  {
+    id: 26,
+    src: '/gallery/photo26.jpg',
+    caption: 'Kamu itu kayak puzzle terakhir yang ngelengkapi hidup aku.'
+  },
+  {
+    id: 27,
+    src: '/gallery/photo27.jpg',
+    caption: 'Kalau ditanya apa pencapaian terbesarku, jawabannya: bisa bikin kamu tersenyum bahagia.'
+  },
+  {
+    id: 28,
+    src: '/gallery/photo28.jpg',
+    caption: 'Makasih ya udah nemenin aku tumbuh dan belajar bareng-bareng.'
+  },
+  {
+    id: 29,
+    src: '/gallery/photo29.jpg',
+    caption: 'Duduk berdua ngobrolin hal random sama kamu itu kemewahan yang nggak bisa dibeli.'
+  },
+  {
+    id: 30,
+    src: '/gallery/photo30.jpg',
+    caption: 'Jangan pernah ragu sama diri kamu sendiri ya, karena di mataku kamu luar biasa.'
+  },
+  {
+    id: 31,
+    src: '/gallery/photo31.jpg',
+    caption: 'Dari sekian banyak kebetulan di dunia, ketemu kamu adalah takdir yang paling aku syukuri.'
+  },
+  {
+    id: 32,
+    src: '/gallery/photo32.jpg',
+    caption: 'Aku mungkin nggak sempurna, tapi aku bakal selalu berusaha jadi yang terbaik buat kamu.'
+  },
+  {
+    id: 33,
+    src: '/gallery/photo33.jpg',
+    caption: 'Apapun masalah yang lagi kamu hadapin, ingat ya ada aku yang siap jadi support system nomor satu.'
+  },
+  {
+    id: 34,
+    src: '/gallery/photo34.jpg',
+    caption: 'Bahagia itu sederhana, sesederhana lihat layar HP dan ada pesan masuk dari kamu.'
+  },
+  {
+    id: 35,
+    src: '/gallery/photo35.jpg',
+    caption: 'Pelukan kamu itu punya magis, bikin dunia yang berisik tiba-tiba jadi tenang.'
+  },
+  {
+    id: 36,
+    src: '/gallery/photo36.jpg',
+    caption: 'Nggak kerasa udah banyak banget cerita yang kita tulis bareng sejak Oktober waktu itu.'
+  },
+  {
+    id: 37,
+    src: '/gallery/photo37.jpg',
+    caption: 'Tetap jadi Lian yang ceria, penyayang, dan selalu bikin kangen ya!'
+  },
+  {
+    id: 38,
+    src: '/gallery/photo38.jpg',
+    caption: 'Aku selalu suka cara kamu menatap dunia, dan aku lebih suka lagi saat matamu menatapku.'
+  },
+  {
+    id: 39,
+    src: '/gallery/photo39.jpg',
+    caption: 'Persiapkan dirimu untuk banyak kejutan dan petualangan seru bareng aku ke depannya!'
+  },
+  {
+    id: 40,
+    src: '/gallery/photo40.jpg',
+    caption: 'I love you in every universe. Selamat ulang tahun yang ke-21, kesayanganku!'
   }
 ];
 

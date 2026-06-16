@@ -124,10 +124,10 @@ export default function ReviewPage() {
                 >
                   <option value="" disabled className="text-slate-500">Pilih momen favoritmu...</option>
                   <option value="Tempat" className="text-slate-800">Tempatnya Asik</option>
-                  <option value="Makanan" className="text-slate-800">Makanannya Enak (1988 Pocha!)</option>
+                  <option value="Makanan" className="text-slate-800">Makanannya Enak</option>
                   <option value="Hadiah" className="text-slate-800">Hadiah Kejutan Ini</option>
-                  <option value="Quality Time" className="text-slate-800">Quality Time Bareng Kamu</option>
-                  <option value="Semua" className="text-slate-800">Semua </option>
+                  <option value="Quality Time" className="text-slate-800">Quality Time Bareng Izac</option>
+                  <option value="Semua" className="text-slate-800">Semuanya pokoknya </option>
                 </select>
               </div>
 
@@ -171,7 +171,7 @@ export default function ReviewPage() {
               </p>
               
               <button
-                onClick={() => router.push('/Fingerprint')}
+                onClick={() => router.push('/Ending')}
                 className="flex items-center gap-2 px-8 py-4 bg-pink-600 text-white font-bold rounded-full hover:bg-pink-500 transition-colors"
               >
                 Tutup Jurnal Hari Ini <ArrowRight size={20} />
